@@ -1,7 +1,7 @@
-%package -n patterns-sailfish-device-configuration-cheeseburger
-Summary: Jolla Configuration cheeseburger
-Requires: patterns-sailfish-device-configuration-common-cheeseburger
-Requires: patterns-sailfish-device-adaptation-cheeseburger
+%package -n patterns-sailfish-device-configuration-dumpling
+Summary: Jolla Configuration dumpling
+Requires: patterns-sailfish-device-configuration-common-dumpling
+Requires: patterns-sailfish-device-adaptation-dumpling
 
 Requires: patterns-sailfish-cellular-apps
 Requires: sailfish-content-graphics-z%{icon_res}
@@ -76,7 +76,7 @@ Recommends: rsync
 Recommends: gnu-bash
 Obsoletes: busybox-symlinks-bash
 
-%description -n patterns-sailfish-device-configuration-cheeseburger
-Pattern with packages for cheeseburger configurations
+%description -n patterns-sailfish-device-configuration-dumpling
+Pattern with packages for dumpling configurations
 
-%files -n patterns-sailfish-device-configuration-cheeseburger
+%files -n patterns-sailfish-device-configuration-dumpling

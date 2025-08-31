@@ -1,10 +1,10 @@
 # Reference: ../droid-configs-device/droid-configs.inc
 
 %define vendor oneplus
-%define device cheeseburger
+%define device dumpling
 
 %define vendor_pretty OnePlus
-%define device_pretty OnePlus 5 (A5000)
+%define device_pretty OnePlus 5T
 
 %define community_adaptation 1
 %define pixel_ratio 1.75
@@ -21,5 +21,5 @@ Obsoletes: ofono-configs-mer
 %define ofono_disable_plugins bluez4,dun_gw_bluez4,hfp_ag_bluez4,hfp_bluez4,dun_gw_bluez5,hfp_bluez5
 
 %include droid-configs-device/droid-configs.inc
-%include patterns/patterns-sailfish-device-adaptation-cheeseburger.inc
-%include patterns/patterns-sailfish-device-configuration-cheeseburger.inc
+%include patterns/patterns-sailfish-device-adaptation-dumpling.inc
+%include patterns/patterns-sailfish-device-configuration-dumpling.inc

@@ -1,17 +1,17 @@
-%package -n patterns-sailfish-device-adaptation-cheeseburger
-Summary: Jolla HW Adaptation cheeseburger
-Requires: droid-hal-cheeseburger
-Requires: droid-hal-cheeseburger-detritus
-Requires: droid-hal-cheeseburger-img-boot
-#Requires: droid-hal-cheeseburger-img-recovery
-Requires: droid-hal-cheeseburger-kernel-modules
-Requires: droid-config-cheeseburger-sailfish
-Requires: droid-config-cheeseburger-pulseaudio-settings
-Requires: droid-config-cheeseburger-policy-settings
-Requires: droid-config-cheeseburger-preinit-plugin
-Requires: droid-config-cheeseburger-flashing
-Requires: droid-config-cheeseburger-bluez5
-Requires: droid-hal-version-cheeseburger
+%package -n patterns-sailfish-device-adaptation-dumpling
+Summary: Jolla HW Adaptation dumpling
+Requires: droid-hal-dumpling
+Requires: droid-hal-dumpling-detritus
+Requires: droid-hal-dumpling-img-boot
+#Requires: droid-hal-dumpling-img-recovery
+Requires: droid-hal-dumpling-kernel-modules
+Requires: droid-config-dumpling-sailfish
+Requires: droid-config-dumpling-pulseaudio-settings
+Requires: droid-config-dumpling-policy-settings
+Requires: droid-config-dumpling-preinit-plugin
+Requires: droid-config-dumpling-flashing
+Requires: droid-config-dumpling-bluez5
+Requires: droid-hal-version-dumpling
 
 # Hybris packages
 Requires: libhybris-libEGL
@@ -77,7 +77,7 @@ Requires: onyx-triambience-settings-plugin
 Requires: gestured
 Requires: onyx-gesture-settings-plugin
 
-%description -n patterns-sailfish-device-adaptation-cheeseburger
-Pattern with packages for cheeseburger HW Adaptation
+%description -n patterns-sailfish-device-adaptation-dumpling
+Pattern with packages for dumpling HW Adaptation
 
-%files -n patterns-sailfish-device-adaptation-cheeseburger
+%files -n patterns-sailfish-device-adaptation-dumpling
